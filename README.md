@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| **Autor/a** | _Nombre y apellidos_ |
-| **Web publicada** | _https://tuusuario.github.io/taller-conectado-tunombre/_ |
+| **Autor/a** | Jon Yu Marroquin |
+| **Web publicada** | https://jonyu123.github.io/taller-conectado-Jon-Yu/ |
 | **Mis tecnologías (Sprint 4)** | _..._ |
 
 ## La nube en mi vida (Sprint 0)
