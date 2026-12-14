@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partes de trabajo</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+  <header class="bg-slate-900 text-white">
+    <div class="relative max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg">TXIRBIL <span class="text-amber-400">Taller Conectado</span></a>
+      <button id="boton-menu" class="md:hidden p-2 text-white" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+        <span class="block w-6 h-0.5 bg-current"></span>
+        <span class="block w-6 h-0.5 bg-current mt-1.5"></span>
+        <span class="block w-6 h-0.5 bg-current mt-1.5"></span>
+      </button>
+      <nav id="menu-principal" class="absolute inset-x-0 top-full z-10 hidden flex-col gap-3 bg-slate-900 px-4 pb-4 text-sm text-slate-300 md:static md:flex md:flex-row md:items-center md:gap-5 md:bg-transparent md:p-0">
+        <a href="index.html" class="hover:text-white">Inicio</a>
+        <a href="nube.html" class="hover:text-white">La nube</a>
+        <a href="partes.html" class="hover:text-white">Partes</a>
+        <a href="maquina-conectada.html" class="hover:text-white">Máquina conectada</a>
+        <a href="tecnologias.html" class="hover:text-white">Tecnologías</a>
+        <a href="propuesta.html" class="hover:text-white">Propuesta</a>
+      </nav>
+    </div>
+  </header>
+  <main class="flex-1 max-w-5xl mx-auto w-full px-4 py-12">
+    <h1 class="text-3xl font-bold">Partes de trabajo</h1>
+  </main>
+  <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
+    TXIRBIL Mecanizados S.L. · Empresa ficticia con fines educativos
+  </footer>
+  <script src="js/menu.js"></script>
+</body>
+</html>
