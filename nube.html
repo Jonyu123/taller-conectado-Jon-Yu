@@ -27,6 +27,68 @@
   </header>
   <main class="flex-1 max-w-5xl mx-auto w-full px-4 py-12">
     <h1 class="text-3xl font-bold">La nube en TXIRBIL</h1>
+    <section class="mt-8" aria-labelledby="servicios-titulo">
+      <h2 id="servicios-titulo" class="text-2xl font-bold">Servicios en la nube que usamos</h2>
+      <p class="mt-2 text-slate-600">Los precios dependen del tipo de cuenta y del plan vigente; no se indican importes fijos.</p>
+      <div class="mt-5 overflow-x-auto rounded-lg border border-slate-300 bg-white">
+        <table class="w-full min-w-[850px] border-collapse text-left text-sm">
+          <caption class="sr-only">Uso, modelo, precio y alternativa si falla cada servicio cloud del proyecto</caption>
+          <thead class="bg-slate-200 text-slate-900">
+            <tr>
+              <th scope="col" class="px-4 py-3 font-semibold">Servicio</th>
+              <th scope="col" class="px-4 py-3 font-semibold">Para qué lo usamos</th>
+              <th scope="col" class="px-4 py-3 font-semibold">Modelo</th>
+              <th scope="col" class="px-4 py-3 font-semibold">Precio</th>
+              <th scope="col" class="px-4 py-3 font-semibold">Qué pasa si falla</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr>
+              <th scope="row" class="px-4 py-3 font-semibold">GitHub</th>
+              <td class="px-4 py-3">Guardar el código y los archivos del proyecto, y registrar sus cambios.</td>
+              <td class="px-4 py-3">SaaS</td>
+              <td class="px-4 py-3">Plan gratuito; también hay planes de pago.</td>
+              <td class="px-4 py-3">No podríamos acceder al repositorio ni guardar cambios nuevos hasta que se recupere el servicio.</td>
+            </tr>
+            <tr class="bg-slate-50">
+              <th scope="row" class="px-4 py-3 font-semibold">GitHub Pages</th>
+              <td class="px-4 py-3">Publicar esta web para que se pueda visitar por Internet.</td>
+              <td class="px-4 py-3">PaaS</td>
+              <td class="px-4 py-3">Incluido sin coste para sitios públicos, con límites y condiciones del plan.</td>
+              <td class="px-4 py-3">La web publicada podría dejar de estar disponible; los archivos del proyecto seguirían en GitHub.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="px-4 py-3 font-semibold">Codespaces</th>
+              <td class="px-4 py-3">Programar y probar la web en un entorno de desarrollo en la nube.</td>
+              <td class="px-4 py-3">PaaS</td>
+              <td class="px-4 py-3">Cuota gratuita limitada; el uso adicional puede ser de pago.</td>
+              <td class="px-4 py-3">No podríamos usar ese entorno; se podría continuar desde otro entorno si tenemos el código.</td>
+            </tr>
+            <tr class="bg-slate-50">
+              <th scope="row" class="px-4 py-3 font-semibold">Copilot</th>
+              <td class="px-4 py-3">Recibir ayuda para escribir y entender código durante el proyecto.</td>
+              <td class="px-4 py-3">SaaS</td>
+              <td class="px-4 py-3">Hay opciones gratuitas y planes de pago, según la cuenta.</td>
+              <td class="px-4 py-3">Dejaríamos de recibir sugerencias; podríamos seguir escribiendo el código manualmente.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="px-4 py-3 font-semibold">Google Forms</th>
+              <td class="px-4 py-3">Recoger las respuestas de los partes de trabajo digitales.</td>
+              <td class="px-4 py-3">SaaS</td>
+              <td class="px-4 py-3">Disponible sin coste con una cuenta personal; Google Workspace tiene planes de pago.</td>
+              <td class="px-4 py-3">El personal no podría enviar partes; habría que anotarlos temporalmente en papel.</td>
+            </tr>
+            <tr class="bg-slate-50">
+              <th scope="row" class="px-4 py-3 font-semibold">Google Sheets</th>
+              <td class="px-4 py-3">Consultar y organizar las respuestas de los partes de trabajo.</td>
+              <td class="px-4 py-3">SaaS</td>
+              <td class="px-4 py-3">Disponible sin coste con una cuenta personal; Google Workspace tiene planes de pago.</td>
+              <td class="px-4 py-3">No podríamos consultar los datos en línea; conviene conservar copias exportadas.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
   </main>
   <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
     TXIRBIL Mecanizados S.L. · Empresa ficticia con fines educativos
