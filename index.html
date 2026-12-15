@@ -30,35 +30,65 @@
   </header>
 
   <main class="flex-1">
-    <section class="bg-slate-100">
-      <div class="max-w-6xl mx-auto px-4 py-10 md:py-16 grid gap-8 md:grid-cols-2 md:items-center">
+    <section class="relative overflow-hidden bg-slate-950 text-white">
+      <div class="absolute inset-0 opacity-20" aria-hidden="true">
+        <div class="h-full w-full bg-[linear-gradient(135deg,transparent_0%,transparent_48%,#fbbf24_49%,#fbbf24_51%,transparent_52%)] bg-[length:90px_90px]"></div>
+      </div>
+      <div class="relative max-w-6xl mx-auto px-4 py-12 md:py-20 grid gap-10 md:grid-cols-2 md:items-center">
         <div>
-          <p class="uppercase tracking-widest text-sm font-semibold text-amber-700">Mecanizado de precisión · Bizkaia · Desde 1994</p>
-          <h1 class="text-4xl md:text-5xl font-bold mt-3 text-slate-900">Bienvenido a taller de Jon Yu</h1>
-          <p class="mt-5 text-lg text-slate-700 max-w-xl">Somos un taller de mecanizado de precisión. Fabricamos piezas a plano para empresas y conectamos nuestras máquinas para mejorar el trabajo diario.</p>
-          <a href="maquina-conectada.html" class="inline-block mt-7 rounded bg-amber-400 px-5 py-3 font-semibold text-slate-900 hover:bg-amber-300">Conoce nuestras máquinas</a>
+          <p class="inline-block rounded-full border border-amber-400/50 bg-amber-400/10 px-4 py-2 text-sm font-semibold uppercase tracking-widest text-amber-300">Mecanizado de precisión · Bizkaia</p>
+          <h1 class="text-4xl md:text-6xl font-bold mt-5 leading-tight">Precisión que <span class="text-amber-400">se fabrica</span>. Datos que <span class="text-amber-400">muestran el camino</span>.</h1>
+          <p class="mt-6 text-lg leading-relaxed text-slate-300 max-w-xl">En TXIRBIL transformamos planos en piezas industriales. Combinamos experiencia en el taller con máquinas conectadas para trabajar con más control y seguridad.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="maquina-conectada.html" class="inline-block rounded bg-amber-400 px-5 py-3 font-semibold text-slate-950 hover:bg-amber-300">Conoce nuestras máquinas</a>
+            <a href="#capacidades" class="inline-block rounded border border-slate-500 px-5 py-3 font-semibold text-white hover:bg-slate-800">Ver capacidades</a>
+          </div>
+          <dl class="mt-10 grid grid-cols-3 gap-3 border-t border-slate-700 pt-6">
+            <div>
+              <dt class="text-xs uppercase tracking-wide text-slate-400">Experiencia</dt>
+              <dd class="mt-1 text-2xl font-bold text-white">Desde 1994</dd>
+            </div>
+            <div>
+              <dt class="text-xs uppercase tracking-wide text-slate-400">Equipos</dt>
+              <dd class="mt-1 text-2xl font-bold text-white">8 máquinas</dd>
+            </div>
+            <div>
+              <dt class="text-xs uppercase tracking-wide text-slate-400">Personas</dt>
+              <dd class="mt-1 text-2xl font-bold text-white">34 profesionales</dd>
+            </div>
+          </dl>
         </div>
-        <figure class="overflow-hidden rounded-lg border border-slate-300 bg-slate-200">
-          <img src="imagenes/torno-cnc.svg" alt="Ilustración de un torno CNC" class="h-64 w-full object-cover md:h-80">
-          <figcaption class="px-3 py-2 text-xs text-slate-600">Ilustración de un torno CNC.</figcaption>
+        <figure class="overflow-hidden rounded-xl border-2 border-amber-400 bg-slate-800 shadow-2xl shadow-black/40">
+          <img src="imagenes/torno-cnc.svg" alt="Ilustración de un torno CNC" class="h-72 w-full object-cover md:h-[430px]">
+          <figcaption class="flex items-center gap-2 px-4 py-3 text-sm text-slate-300">
+            <span class="h-3 w-3 rounded-full bg-green-400" aria-hidden="true"></span>
+            Tecnología CNC para piezas de precisión
+          </figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="max-w-6xl mx-auto px-4 py-12 md:py-16">
+    <section id="capacidades" class="max-w-6xl mx-auto px-4 py-12 md:py-16">
       <p class="text-sm font-semibold uppercase tracking-widest text-slate-500">Quiénes somos</p>
-      <h2 class="mt-2 text-3xl font-bold text-slate-900">Piezas precisas para trabajos exigentes</h2>
-      <p class="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">TXIRBIL es una empresa ficticia de Bizkaia con 34 personas. Trabajamos a partir de planos para fabricar componentes metálicos con operaciones de torneado, fresado y rectificado.</p>
+      <h2 class="mt-2 text-3xl md:text-4xl font-bold text-slate-900">De plano a pieza terminada</h2>
+      <p class="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">Cada pieza pasa por un proceso controlado: preparar el programa, mecanizar el material, medir las cotas y comprobar el resultado final.</p>
 
-      <div class="mt-10 grid gap-8 md:grid-cols-2">
-        <div class="border-t-4 border-amber-400 pt-4">
-          <h3 class="text-xl font-bold text-slate-900">Qué fabricamos</h3>
-          <p class="mt-2 text-slate-700">Ejes, casquillos, bridas, piñones y soportes, mecanizados según las medidas y tolerancias del plano de cada cliente.</p>
-        </div>
-        <div class="border-t-4 border-teal-700 pt-4">
-          <h3 class="text-xl font-bold text-slate-900">Sectores a los que servimos</h3>
-          <p class="mt-2 text-slate-700">Fabricamos piezas para empresas de los sectores eólico, ferroviario y aeronáutico.</p>
-        </div>
+      <div class="mt-10 grid gap-5 md:grid-cols-3">
+        <article class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+          <p class="text-sm font-bold uppercase tracking-widest text-amber-700">01 · Torneado</p>
+          <h3 class="mt-3 text-xl font-bold text-slate-900">Cilindros y ejes</h3>
+          <p class="mt-2 text-slate-700">Fabricamos piezas giratorias como ejes, casquillos y pasadores con medidas y tolerancias controladas.</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+          <p class="text-sm font-bold uppercase tracking-widest text-amber-700">02 · Fresado</p>
+          <h3 class="mt-3 text-xl font-bold text-slate-900">Caras y perfiles</h3>
+          <p class="mt-2 text-slate-700">Mecanizamos superficies, ranuras y perfiles para fabricar bridas, soportes y piezas complejas.</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+          <p class="text-sm font-bold uppercase tracking-widest text-amber-700">03 · Rectificado</p>
+          <h3 class="mt-3 text-xl font-bold text-slate-900">Acabado preciso</h3>
+          <p class="mt-2 text-slate-700">Obtenemos acabados finos y cotas exigentes cuando el plano necesita una precisión especial.</p>
+        </article>
       </div>
     </section>
 
