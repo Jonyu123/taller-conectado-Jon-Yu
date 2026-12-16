@@ -132,6 +132,31 @@
       </div>
     </section>
 
+    <section class="mt-12" aria-labelledby="seguridad-nube">
+      <h2 id="seguridad-nube" class="text-2xl font-bold">Seguridad de los partes en la nube</h2>
+      <p class="mt-3 max-w-3xl leading-relaxed text-slate-700">El operario abre el formulario con el QR de la página de <a href="partes.html" class="font-semibold text-blue-800 underline">Partes</a>. Google Forms guarda cada respuesta en Google Sheets y la web lee una versión publicada como CSV. Al pulsar «Actualizar», se vuelven a consultar los datos.</p>
+      <div class="mt-5 grid gap-5 md:grid-cols-2">
+        <article class="rounded-lg border border-slate-300 bg-white p-5">
+          <h3 class="text-xl font-bold">Permisos y datos públicos</h3>
+          <ul class="mt-3 list-disc space-y-2 pl-5 text-slate-700">
+            <li>Da permiso de edición de la hoja solo a las personas responsables. El operario envía respuestas desde el formulario, sin editar la hoja.</li>
+            <li>El formulario debe permitir responder a quienes tengan su enlace. No pongas nombres, contraseñas ni datos personales en las preguntas.</li>
+            <li>Al publicar la hoja como CSV, cualquier persona que encuentre el enlace puede leer sus filas. Publica solo las columnas necesarias y usa códigos como OP-01 en vez de nombres.</li>
+            <li>El CSV publicado es de lectura; no sirve para editar la hoja. No compartas el enlace de edición con la web.</li>
+          </ul>
+        </article>
+        <article class="rounded-lg border border-slate-300 bg-white p-5">
+          <h3 class="text-xl font-bold">Proteger y recuperar la hoja</h3>
+          <ul class="mt-3 list-disc space-y-2 pl-5 text-slate-700">
+            <li>Activa la verificación en dos pasos en la cuenta de Google: además de la contraseña, se pide una segunda comprobación si alguien intenta entrar.</li>
+            <li>Para recuperar cambios: abre la hoja y elige <strong>Archivo → Historial de versiones → Ver historial de versiones</strong>. Revisa una versión y restáurala si hace falta.</li>
+            <li>Comprueba estos ajustes desde la cuenta propietaria antes de usar datos reales. Esta página no puede confirmar si la verificación en dos pasos está activada ni si se ha probado la recuperación.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="mt-4 rounded-lg border border-amber-300 bg-amber-50 p-4 text-slate-800"><strong>Para conectar Google:</strong> crea el formulario y su hoja de respuestas, publica la hoja como CSV y copia el enlace del formulario y el enlace CSV en las dos constantes indicadas al principio de <code class="rounded bg-white px-1">js/partes.js</code>. Mientras falten, la página de partes identifica los datos como una demostración.</p>
+    </section>
+
     <section class="mt-12" aria-labelledby="balance-titulo">
       <h2 id="balance-titulo" class="text-2xl font-bold">Ventajas e inconvenientes para TXIRBIL</h2>
       <div class="mt-5 grid gap-8 md:grid-cols-2">

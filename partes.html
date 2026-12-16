@@ -27,10 +27,80 @@
   </header>
   <main class="flex-1 max-w-5xl mx-auto w-full px-4 py-12">
     <h1 class="text-3xl font-bold">Partes de trabajo</h1>
+    <p class="mt-3 max-w-3xl text-lg leading-relaxed text-slate-700">El operario escanea el QR con la tablet y rellena el formulario. Las respuestas llegan a una hoja de cálculo y aparecen aquí al actualizar.</p>
+
+    <section class="mt-8 grid gap-6 md:grid-cols-[minmax(0,1fr)_2fr]" aria-label="Formulario y resumen de producción">
+      <div class="rounded-lg border border-slate-300 bg-white p-5 text-center">
+        <h2 class="text-2xl font-bold">Rellena un parte</h2>
+        <div id="codigo-qr" class="mx-auto mt-5 flex min-h-64 max-w-64 items-center justify-center rounded border border-slate-200 bg-white p-3" aria-label="Código QR del formulario">
+          <p class="text-sm text-slate-600">Preparando el código QR...</p>
+        </div>
+        <p class="mt-4 text-lg font-semibold">Escanea para rellenar tu parte</p>
+        <a id="enlace-formulario" class="mt-3 hidden break-all text-sm font-semibold text-blue-800 underline" target="_blank" rel="noopener noreferrer">Abrir formulario</a>
+        <p id="aviso-qr" class="mt-3 text-sm text-slate-600" aria-live="polite"></p>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold">Resumen de producción</h2>
+        <p id="estado-carga" class="mt-3 rounded-lg bg-blue-50 p-4 text-blue-900" role="status" aria-live="polite">Cargando partes...</p>
+        <div class="mt-5 grid gap-3 sm:grid-cols-2">
+          <article class="rounded-lg border border-slate-300 bg-white p-4">
+            <h3 class="text-sm font-semibold text-slate-600">Piezas buenas</h3>
+            <p id="total-buenas" class="mt-1 text-3xl font-bold">—</p>
+          </article>
+          <article class="rounded-lg border border-slate-300 bg-white p-4">
+            <h3 class="text-sm font-semibold text-slate-600">Piezas defectuosas</h3>
+            <p id="total-defectuosas" class="mt-1 text-3xl font-bold">—</p>
+          </article>
+          <article class="rounded-lg border border-slate-300 bg-white p-4">
+            <h3 class="text-sm font-semibold text-slate-600">Porcentaje defectuoso</h3>
+            <p id="porcentaje-defectuosas" class="mt-1 text-3xl font-bold">—</p>
+          </article>
+          <article class="rounded-lg border border-slate-300 bg-white p-4">
+            <h3 class="text-sm font-semibold text-slate-600">Incidencias</h3>
+            <p id="total-incidencias" class="mt-1 text-3xl font-bold">—</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-10" aria-labelledby="ultimos-partes">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 id="ultimos-partes" class="text-2xl font-bold">Últimos partes</h2>
+          <p class="mt-1 text-slate-600">Se muestran como máximo los 20 más recientes.</p>
+        </div>
+        <button id="boton-actualizar" class="rounded bg-amber-400 px-5 py-3 font-bold text-slate-950 hover:bg-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-700" type="button">Actualizar</button>
+      </div>
+      <div class="mt-4 overflow-x-auto rounded-lg border border-slate-300 bg-white">
+        <table class="w-full min-w-[900px] border-collapse text-left text-sm">
+          <caption class="sr-only">Últimos partes de trabajo recibidos</caption>
+          <thead class="bg-slate-200 text-slate-900">
+            <tr>
+              <th scope="col" class="px-3 py-3 font-semibold">Fecha y hora</th>
+              <th scope="col" class="px-3 py-3 font-semibold">Operario</th>
+              <th scope="col" class="px-3 py-3 font-semibold">Turno</th>
+              <th scope="col" class="px-3 py-3 font-semibold">Máquina</th>
+              <th scope="col" class="px-3 py-3 font-semibold">Pieza</th>
+              <th scope="col" class="px-3 py-3 font-semibold">Buenas</th>
+              <th scope="col" class="px-3 py-3 font-semibold">Defectuosas</th>
+              <th scope="col" class="px-3 py-3 font-semibold">Incidencia</th>
+              <th scope="col" class="px-3 py-3 font-semibold">Descripción</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-partes" class="divide-y divide-slate-200">
+            <tr><td class="px-3 py-4 text-slate-600" colspan="9">Cargando partes...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
   </main>
   <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
     TXIRBIL Mecanizados S.L. · Empresa ficticia con fines educativos
   </footer>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="js/partes.js"></script>
   <script src="js/menu.js"></script>
 </body>
 </html>
