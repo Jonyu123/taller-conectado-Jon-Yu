@@ -27,7 +27,62 @@
   </header>
   <main class="flex-1 max-w-5xl mx-auto w-full px-4 py-12">
     <h1 class="text-3xl font-bold">Máquina conectada</h1>
-    <p class="mt-3 max-w-3xl text-slate-600">La prueba piloto recoge datos de sensores del torno TC-02 y del centro de mecanizado CM-02.</p>
+    <p class="mt-3 max-w-3xl leading-relaxed text-slate-700">En octubre de 2026, TXIRBIL instaló sensores en dos máquinas del taller. Cada 10 minutos envían lecturas para conocer su estado y ayudar a revisar lo que ocurre durante el trabajo.</p>
+
+    <section class="mt-8 grid gap-5 md:grid-cols-2" aria-label="Máquinas con sensores">
+      <article class="rounded-lg border border-slate-300 bg-white p-5">
+        <p class="text-sm font-bold uppercase tracking-wider text-amber-700">Torno CNC</p>
+        <h2 class="mt-2 text-2xl font-bold">TC-02</h2>
+        <p class="mt-2 text-slate-700">Torno CNC con herramienta motorizada, incorporado en 2019. Forma parte de la prueba piloto de sensores.</p>
+      </article>
+      <article class="rounded-lg border border-slate-300 bg-white p-5">
+        <p class="text-sm font-bold uppercase tracking-wider text-amber-700">Centro de mecanizado</p>
+        <h2 class="mt-2 text-2xl font-bold">CM-02</h2>
+        <p class="mt-2 text-slate-700">Centro de mecanizado vertical de 3 ejes, incorporado en 2020. También envía datos en la prueba piloto.</p>
+      </article>
+    </section>
+
+    <section class="mt-10" aria-labelledby="datos-sensores">
+      <h2 id="datos-sensores" class="text-2xl font-bold">¿Qué miden los sensores?</h2>
+      <div class="mt-4 overflow-x-auto rounded-lg border border-slate-300 bg-white">
+        <table class="w-full min-w-[560px] border-collapse text-left">
+          <thead class="bg-slate-200">
+            <tr>
+              <th scope="col" class="px-4 py-3">Dato</th>
+              <th scope="col" class="px-4 py-3">Qué nos dice</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr><th scope="row" class="px-4 py-3 font-semibold">Estado</th><td class="px-4 py-3">Si la máquina trabaja, está parada, en alarma o averiada.</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold">RPM</th><td class="px-4 py-3">Revoluciones del husillo por minuto.</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold">Temperatura</th><td class="px-4 py-3">Temperatura del husillo en grados Celsius.</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold">Vibración</th><td class="px-4 py-3">Vibración medida en mm/s.</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold">Consumo</th><td class="px-4 py-3">Potencia eléctrica consumida en kW.</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold">Contador de piezas</th><td class="px-4 py-3">Piezas fabricadas acumuladas.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mt-10" aria-labelledby="vibracion-titulo">
+      <h2 id="vibracion-titulo" class="text-2xl font-bold">Semáforo de vibración</h2>
+      <p class="mt-2 text-slate-600">Referencia simplificada del manual del fabricante. Sigue siempre el procedimiento de seguridad del taller.</p>
+      <div class="mt-4 grid gap-3 sm:grid-cols-3">
+        <p class="rounded-lg bg-green-100 p-4 font-semibold text-green-900">Verde: menos de 2,8 mm/s</p>
+        <p class="rounded-lg bg-yellow-100 p-4 font-semibold text-yellow-900">Amarillo: de 2,8 a 7,1 mm/s</p>
+        <p class="rounded-lg bg-red-100 p-4 font-semibold text-red-900">Rojo: más de 7,1 mm/s</p>
+      </div>
+      <p class="mt-3 rounded-lg border border-amber-300 bg-amber-50 p-4 text-slate-800">Temperatura: el proyecto fija un aviso a partir de 45 °C.</p>
+    </section>
+
+    <section class="mt-10 rounded-lg border-l-4 border-red-600 bg-white p-5" aria-labelledby="averia-titulo">
+      <h2 id="averia-titulo" class="text-2xl font-bold">La avería del TC-02</h2>
+      <p class="mt-3 leading-relaxed text-slate-700">El 3 de noviembre de 2026, durante el turno de tarde, falló un rodamiento del husillo del TC-02. La máquina quedó parada más de un día y se retrasaron pedidos.</p>
+      <p class="mt-3 leading-relaxed text-slate-700">El archivo de sensores contiene lecturas del 5 de octubre al 13 de noviembre de 2026. Revisar las lecturas anteriores a la avería puede ayudar a buscar señales, pero no basta para asegurar que se habría podido evitar.</p>
+      <p class="mt-3 font-semibold text-slate-900">Pregunta para el taller: ¿qué cambios muestran los datos del TC-02 antes de la avería?</p>
+    </section>
+
+    <p class="mt-6 text-sm text-slate-600">Fuente: <a href="docs/empresa-txirbil.md" class="underline">dosier de TXIRBIL</a> y <a href="datos/sensores_maquinas.csv" class="underline">datos de sensores</a>. Comprueba los datos antes de tomar decisiones de mantenimiento.</p>
   </main>
   <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
     TXIRBIL Mecanizados S.L. · Empresa ficticia con fines educativos
